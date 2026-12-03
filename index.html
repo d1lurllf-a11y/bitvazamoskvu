@@ -9,14 +9,14 @@
 
     body {
         font-family: Georgia, 'Times New Roman', serif;
-        /* УБРАН ЧЕРНЫЙ ГРАДИЕНТ - ТАНКИ ТЕПЕРЬ ВИДНЫ */
+       
         background: url('images/tanks_bg.jpg') center/cover scroll no-repeat;
         background-color: #1a1a1a;
         color: #f2e8d5;
         line-height: 1.7;
     }
 
-    /* --- ШАПКА С ПРОШЛЫМ ФОНОМ --- */
+
     header {
         background: linear-gradient(rgba(15,5,5,0.75), rgba(15,5,5,0.92)),
                     url('images/header.jpg') center/cover no-repeat;
@@ -63,7 +63,7 @@
         text-shadow: 1px 1px 3px rgba(0,0,0,1);
     }
 
-    /* --- НАВИГАЦИЯ --- */
+ 
     nav {
         background-color: #1a0505;
         border-bottom: 2px solid #c62828;
@@ -101,7 +101,7 @@
     section {
         margin-bottom: 45px;
         padding: 30px;
-        /* БЛОКИ СДЕЛАНЫ ЧУТЬ ПРОЗРАЧНЫМИ, ЧТОБЫ ФОН-ТАНКИ ПРОСВЕЧИВАЛ */
+      
         background-color: rgba(21, 21, 21, 0.92);
         backdrop-filter: blur(4px);
         border: 1px solid #2a2a2a;
@@ -153,7 +153,7 @@
         font-style: italic;
     }
 
-    /* --- ГАЛЕРЕЯ ГЕРОЕВ (3 В РЯД) --- */
+
     .heroes-gallery {
         display: grid;
         grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
@@ -191,33 +191,7 @@
         text-align: center;
     }
 
-    /* --- БЛОК С МУЗЫКОЙ --- */
-    .music-box {
-        background-color: #1f0a0a;
-        border: 2px solid #c62828;
-        border-radius: 8px;
-        padding: 20px;
-        margin: 25px 0;
-        text-align: center;
-    }
-
-    .music-box h3 {
-        color: #ff6b5e;
-        margin-bottom: 10px;
-    }
-
-    .music-box p {
-        font-style: italic;
-        color: #e8c56a;
-        margin-bottom: 15px;
-    }
-
-    .music-box audio {
-        width: 100%;
-        max-width: 500px;
-    }
-
-    /* --- ФАКТ --- */
+  
     .fact {
         background-color: #242424;
         border-left: 4px solid #9e9e9e;
@@ -231,7 +205,7 @@
 
     .fact strong { color: #e8c56a; font-style: normal; }
 
-    /* --- ТАЙМЛАЙН --- */
+ 
     .timeline { list-style: none; position: relative; padding-left: 0; }
 
     .timeline::before {
@@ -265,7 +239,7 @@
 
     .timeline li strong { color: #ff6b5e; }
 
-    /* --- ПОДВАЛ С АВТОРАМИ --- */
+
     footer {
         background-color: #1a0505;
         border-top: 3px solid #c62828;
@@ -327,16 +301,7 @@
         </div>
     </section>
 
-    <!-- БЛОК С МУЗЫКОЙ -->
-    <section id="music">
-        <h2>Музыка военных лет</h2>
-        <div class="music-box">
-            <h3>«Марш защитников Москвы»</h3>
-            <p>Музыка: Б. Мокроусов, слова: А. Сурков (1941). Одна из главных песен обороны столицы.</p>
-            <audio controls>
-                <source src="images/march.mp3" type="audio/mpeg">
-                Ваш браузер не поддерживает аудио.
-            </audio>
+
         </div>
         <div class="fact">
             <strong>Интересно:</strong> В ноябре 1941 года стихи Алексея Суркова были опубликованы в газете «Красноармейская правда», а затем положены на музыку Борисом Мокроусовым. Марш стал символом решимости защитить столицу.
